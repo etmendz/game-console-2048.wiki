@@ -1,0 +1,1 @@
+(c) etmendz All rights reserved.
