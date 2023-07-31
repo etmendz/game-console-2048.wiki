@@ -2,13 +2,11 @@ Welcome to the game-console-2048 wiki!
 
 The game-console-2048 repo is created as a #LearnToCode project. It is not meant to be a distributable product, thus the absence of build or package releases.
 
-To work with the game-console-2048 repo, use the following:
+To work with the game-console-2048 repo, use any of the following:
 
-* [Visual Studio Community Edition](https://visualstudio.microsoft.com/vs/community/)
+* [Visual Studio Community Edition](https://visualstudio.microsoft.com/vs/community/) or [.NET IDEs](https://dotnet.microsoft.com/en-us/platform/tools), and/or [.NET CLI](https://learn.microsoft.com/en-us/dotnet/core/tools/)
     * Please observe if the repo's About section has a "-preview" label. If so, be sure to use the appropriate preview version.
-* [GitHub Desktop](https://desktop.github.com/)
-
-You can also use compatible [.NET IDEs](https://dotnet.microsoft.com/en-us/platform/tools), [.NET CLI](https://learn.microsoft.com/en-us/dotnet/core/tools/), and [git CLI](https://git-scm.com/).
+* [GitHub Desktop](https://desktop.github.com/) or [Git GUI Clients](https://git-scm.com/downloads/guis), and/or [Git CLI](https://git-scm.com/)
 
 The game-console-2048 repo contains the GameConsole2048 solution. When built using .NET, the resulting program can be run on a console or terminal window. Following the native AOT publishing steps, actual games have been played on Windows 11, WSL+Debian and Raspberry Pi 400.
 
