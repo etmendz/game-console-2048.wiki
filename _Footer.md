@@ -1,1 +1,1 @@
-(c) etmendz All rights reserved.
+(c) Mendz, etmendz. All rights reserved.
