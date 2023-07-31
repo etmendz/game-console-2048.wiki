@@ -12,6 +12,6 @@ The game-console-2048 repo contains the GameConsole2048 solution. When built usi
 
 Various GitHub features such as Actions and Security are explored in the game-console-2048 repo. These are mostly for the author's education and learning. If they can be shared, they will be available and visible publicly.
 
-People are encouraged to use this project for educational and learning purposes.
+People are encouraged to use this [project](https://github.com/etmendz/game-console-2048) for educational and learning purposes.
 
 Comments, ideas, and suggestions are welcome.
